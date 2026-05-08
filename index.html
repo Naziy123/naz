@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniAssist Smart Enquiry</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar">
+      <h1>UniAssist</h1>
+      <p class="sub">Smart Enquiry Chatbot</p>
+      <nav id="topic-list" class="topics"></nav>
+      <button id="escalate-btn" class="escalate">Talk to an Advisor</button>
+      <p class="hours">Available Mon–Fri, 9 AM – 5 PM</p>
+    </aside>
+
+    <section class="chat-panel">
+      <header>
+        <h2 id="active-topic">General</h2>
+        <p class="status"><span class="dot"></span>Online · Typically replies instantly</p>
+      </header>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <form id="chat-form" class="composer">
+        <input id="chat-input" type="text" placeholder="Ask me anything about the university..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
