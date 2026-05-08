@@ -1,0 +1,38 @@
+:root {
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --accent: #22539a;
+  --muted: #667085;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); }
+.app { min-height: 100vh; display: grid; grid-template-columns: 300px 1fr; }
+.sidebar { background: #fff; border-right: 1px solid #e7e7e7; padding: 22px; }
+h1 { margin: 0; color: #222; }
+.sub { margin: 2px 0 20px; color: #8b8b8b; }
+.topics { display: grid; gap: 10px; margin-bottom: 20px; }
+.topic-btn {
+  text-align: left; padding: 12px 14px; border-radius: 10px; border: 1px solid #e3e6ee;
+  background: #f8f9fc; cursor: pointer; font-size: 18px;
+}
+.topic-btn.active { border-color: #c6d6f7; background: #e8f0ff; color: #1f4f95; }
+.escalate {
+  width: 100%; border: none; border-radius: 12px; padding: 14px; background: var(--accent);
+  color: #fff; font-size: 22px; cursor: pointer; margin-top: auto;
+}
+.hours { color: #8b8b8b; text-align: center; }
+.chat-panel { display: grid; grid-template-rows: auto 1fr auto; }
+header { padding: 20px; border-bottom: 1px solid #ececec; background: #fff; }
+.status { margin: 8px 0 0; color: #8a8a8a; }
+.dot { width: 8px; height: 8px; display: inline-block; border-radius: 50%; background: #31c064; }
+.messages { padding: 20px; overflow: auto; display: grid; gap: 14px; align-content: start; }
+.msg { max-width: 70%; padding: 12px 14px; border-radius: 12px; line-height: 1.35; }
+.msg.user { justify-self: end; background: #d9e8ff; }
+.msg.bot { justify-self: start; background: #fff; border: 1px solid #e6e6e6; }
+.composer { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 14px; border-top: 1px solid #ececec; background: #fff; }
+#chat-input { padding: 14px; border-radius: 10px; border: 1px solid #d6d6d6; font-size: 16px; }
+.composer button { border: none; border-radius: 10px; background: var(--accent); color: white; padding: 0 20px; font-size: 16px; }
+@media (max-width: 900px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { border-right: none; border-bottom: 1px solid #e7e7e7; }
+}
